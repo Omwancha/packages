@@ -1,2 +1,2 @@
 # mypackage
-This library was created as atrial to publishing your own package
+This library was created as a trial to publishing a package
